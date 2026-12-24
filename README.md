@@ -1,6 +1,6 @@
 # .github
 
-O perfil da organização **DataForge**.
+O perfil da organização **Alloy**.
 
 `profile/README.md` é o que aparece em
 <https://github.com/dataforge-df>. O GitHub renderiza esse arquivo como
