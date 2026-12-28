@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/estevam5s/alloy-language/main/icone.png" alt="Alloy" width="104" />
+<img src="https://raw.githubusercontent.com/estevam5s/aft-language/main/icone.png" alt="Aft" width="104" />
 
-# Alloy
+# Aft
 
 **Uma linguagem de programação em Python puro, sem nenhuma dependência externa.** Lexer, parser, analisador estático e interpretador próprios, 98 módulos de biblioteca padrão, frameworks para web, painéis, desktop e celular, e mais de 7.100 testes rodando em Linux, macOS e Windows.
 
-[![Site](https://img.shields.io/badge/Site-alloy.estevamsouza.com.br-1863DE?style=for-the-badge&labelColor=1f2937)](https://alloy.estevamsouza.com.br)
-[![PyPI](https://img.shields.io/badge/PyPI-alloy--language-3775A9?style=for-the-badge)](https://pypi.org/project/alloy-language/)
-[![Código](https://img.shields.io/badge/C%C3%B3digo-estevam5s%2FAlloy-181717?style=for-the-badge)](https://github.com/estevam5s/alloy)
-[![Docs](https://img.shields.io/badge/Docs-em_Markdown-3a6475?style=for-the-badge)](https://github.com/dataforge-df/docs)
+[![Site](https://img.shields.io/badge/Site-aft.estevamsouza.com.br-1863DE?style=for-the-badge&labelColor=1f2937)](https://aft.estevamsouza.com.br)
+[![PyPI](https://img.shields.io/badge/PyPI-aft--language-3775A9?style=for-the-badge)](https://pypi.org/project/aft-language/)
+[![Código](https://img.shields.io/badge/C%C3%B3digo-estevam5s%2Faft-181717?style=for-the-badge)](https://github.com/estevam5s/aft)
+[![Docs](https://img.shields.io/badge/Docs-em_Markdown-3a6475?style=for-the-badge)](https://github.com/linguagem-aft/docs)
 
 [Um programa](#um-programa-inteiro) · [Em números](#em-números) · [Instalar](#instalar) · [A linguagem](#a-linguagem) · [Frameworks](#frameworks) · [Arquitetura](#arquitetura) · [Zero dependência](#zero-dependência-de-verdade) · [Repositórios](#repositórios)
 
@@ -19,7 +19,7 @@
 
 ### Um programa inteiro
 
-```alloy
+```aft
 adopt Arcane.Vitrine as V
 adopt Arcane.Database as Banco
 
@@ -48,7 +48,7 @@ JavaScript, sem build e sem `pip install` de nada além da própria linguagem.
 |---|---|
 | **81** palavras reservadas, mais 32 contextuais | **231** funções embutidas, sem `adopt` |
 | **98** módulos e **2.485** símbolos na biblioteca padrão | **71** comandos na CLI, em 7 grupos |
-| **219** códigos de erro, cada um com `alloy explain` | **7.100+** testes em 7 ambientes da CI (Python 3.10 a 3.13) |
+| **219** códigos de erro, cada um com `aft explain` | **7.100+** testes em 7 ambientes da CI (Python 3.10 a 3.13) |
 | **926** exercícios que se conferem com `assert` | **mais de 900** páginas de documentação, **3.904** trechos que rodam |
 | **56** capítulos no livro, cada bloco executado no PDF | **177** snippets do VS Code, servidor de linguagem e depurador |
 | **~170 mil** linhas de Python no núcleo e na biblioteca | **6×** mais rápida que o Python num laço numérico de 10 milhões |
@@ -56,9 +56,9 @@ JavaScript, sem build e sem `pip install` de nada além da própria linguagem.
 ### Instalar
 
 ```bash
-curl -fsSL https://alloy.estevamsouza.com.br/instalar.sh | sh    # macOS e Linux
-iwr -useb https://alloy.estevamsouza.com.br/instalar.ps1 | iex   # Windows
-pip install alloy-language                                           # qualquer sistema com Python 3.10+
+curl -fsSL https://aft.estevamsouza.com.br/instalar.sh | sh    # macOS e Linux
+iwr -useb https://aft.estevamsouza.com.br/instalar.ps1 | iex   # Windows
+pip install aft-language                                           # qualquer sistema com Python 3.10+
 ```
 
 | Onde | Como |
@@ -69,11 +69,11 @@ pip install alloy-language                                           # qualquer 
 | Docker | imagem multi-estágio com usuário sem privilégio |
 | Navegador | o interpretador inteiro no Pyodide: é o botão Executar de cada exemplo do site |
 | Arduino UNO, UNO R4, Mega, ESP32 | `Arcane.IoT` pela serial, com Firmata próprio |
-| Android | `alloy mobile apk` gera um APK assinado com WebView, sem Gradle |
+| Android | `aft mobile apk` gera um APK assinado com WebView, sem Gradle |
 
 ### A linguagem
 
-| Conceito | Alloy |
+| Conceito | Aft |
 |---|---|
 | `=` / `const` / `print` | `:=` / `steady` / `out` |
 | `if` / `elif` / `else` | `given` / `orif` / `otherwise` |
@@ -86,7 +86,7 @@ pip install alloy-language                                           # qualquer 
 | `Decimal("19.99")` | `19.99d` |
 
 O analisador estático **atravessa arquivos**: chamar uma ação que não existe ou com o número errado de argumentos é
-acusado antes de rodar, mesmo quando o módulo vem de outro `.al`.
+acusado antes de rodar, mesmo quando o módulo vem de outro `.aft`.
 
 ### Frameworks
 
@@ -102,7 +102,7 @@ acusado antes de rodar, mesmo quando o módulo vem de outro `.al`.
 
 ```mermaid
 flowchart LR
-  SRC[".al"] --> LX["Lexer"] --> PS["Parser<br/>recursivo descendente"] --> AST["AST tipada"]
+  SRC[".aft"] --> LX["Lexer"] --> PS["Parser<br/>recursivo descendente"] --> AST["AST tipada"]
   AST --> AN["Analisador estático<br/>entre arquivos"]
   AN --> IN["Interpretador"]
   IN --> STD["Biblioteca padrão<br/>98 módulos em Python puro"]
@@ -135,17 +135,17 @@ nunca briga com a de outro pacote.
 
 | Repositório | O que tem | Acesso |
 |---|---|---|
-| [docs](https://github.com/dataforge-df/docs) | Documentação oficial do Alloy: instalação, tutorial, referência da linguagem, biblioteca padrão, framework web Kiln, Vitrine, banco de dados, testes, arquitetura do interpretador, estabilidade e roadmap. | público |
-| [estevam5s/alloy-language](https://github.com/estevam5s/alloy-language) | a extensão do VS Code: servidor de linguagem, depurador, testes e snippets | público |
+| [docs](https://github.com/linguagem-aft/docs) | Documentação oficial do Aft: instalação, tutorial, referência da linguagem, biblioteca padrão, framework web Kiln, Vitrine, banco de dados, testes, arquitetura do interpretador, estabilidade e roadmap. | público |
+| [estevam5s/aft-language](https://github.com/estevam5s/aft-language) | a extensão do VS Code: servidor de linguagem, depurador, testes e snippets | público |
 
 | Repositório | O que tem | Acesso |
 |---|---|---|
-| [estevam5s/alloy](https://github.com/estevam5s/alloy) | o código da linguagem: núcleo, biblioteca padrão, CLI, frameworks, exercícios, livro e instaladores | privado por enquanto |
+| [estevam5s/aft](https://github.com/estevam5s/aft) | o código da linguagem: núcleo, biblioteca padrão, CLI, frameworks, exercícios, livro e instaladores | privado por enquanto |
 
 Licença MIT.
 
 ### Contato
 
-[alloy.estevamsouza.com.br](https://alloy.estevamsouza.com.br) · [PyPI](https://pypi.org/project/alloy-language/) · [estevamsouza.com.br](https://estevamsouza.com.br) · [GitHub @estevam5s](https://github.com/estevam5s) · [contato@estevamsouza.com.br](mailto:contato@estevamsouza.com.br)
+[aft.estevamsouza.com.br](https://aft.estevamsouza.com.br) · [PyPI](https://pypi.org/project/aft-language/) · [estevamsouza.com.br](https://estevamsouza.com.br) · [GitHub @estevam5s](https://github.com/estevam5s) · [contato@estevamsouza.com.br](mailto:contato@estevamsouza.com.br)
 
-<sub>© Estevam Souza · Alloy</sub>
+<sub>© Estevam Souza · Aft</sub>
